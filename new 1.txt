@@ -1,0 +1,153 @@
+# AI Recommendation System
+
+## Project Overview 
+
+The AI Recommendation System is a simple python_based application that recommends course based on a user s intersts. The system compares the user s input with predefined course categories and displays the most relevant recommendations along with a similarity score.
+
+Thes project demonstrates the basic concept of recommendation system using Python data  structures and set operation.
+
+---
+
+## Features
+
+-Accepts multiple user interstsas input.
+-Matches user intersts with predefined course categories.
+-Calculates similarity usingset intersection.
+-Displays recommended courses sorted by similarity score.
+-Simple and beginner-friendly Python implementation.
+
+---
+
+## Technologies Used
+
+-python 3
+-LIsts
+-Dictionaries
+-Set
+-Loops
+-Condetional Statements
+
+---
+
+## Project Structure
+'''
+AI-Recommendation-system/
+|
+|  recommendation_system.py
+|  README.md
+'''
+ 
+---
+
+##Dataset
+
+The project contains the following predefined courses:
+
+-Python Programming
+-Machin Learning
+-Web Devlopment
+-Graphic Design
+-Digtal Marketing
+
+Each course contains:
+
+-Course Name
+-Category List
+
+Example:
+
+'''python
+{
+"name": "python programming", 
+"category": ["programming", "python", "coding", "technology"]
+}
+'''
+
+---
+
+## How It Works
+
+1. Displays available interests.
+2. Ures enters interests separated by commas.
+3. Input is converted into a list.
+4. The program compares user interests with each course category.
+5. Similerity score in calculated using set intersection.
+6. Courses are sorted in descending order of similarity.
+7. Recommendation Courses are displayed.
+
+---
+
+## How to Run
+1. Install Python 3
+2. Save the file as:
+
+'''
+recommendation_system.py
+'''
+
+3. Open Terminal or Command Promt.
+4. Run the program
+
+'''bash
+python recommendation_system.py
+'''
+
+---
+
+## Sempal Input
+
+'''
+Enter your interests(comma separated):
+python, ai, technology
+'''
+
+## Sample Output
+
+'''
+Recommended compares: 
+
+Machin Learning | Similerity Score: 3
+Data Science | Similerity Score: 2 
+Python Programming | Similerity Score: 2
+'''
+
+---
+
+## Recommendation Logic
+
+The similarity score is calculated using Python Set Intersection.
+
+'''python
+score = len(set(user_preferences) &  set(item)["category"])
+'''
+
+Higher similarity score mean a better recommendation.
+
+---
+
+## Learning Outcomes
+
+This project help understand:
+
+-Python Programming
+-Data structures
+-Recommendation system basics
+-Set operations
+-Sorting using lambda functions
+-User input handling
+
+---
+
+## Future Improvements
+
+-Add more courses.
+-Store dataset in a CSV or JSON file.
+-Build a graphical user interface (GUI).
+-Add machin learning-based recommendations.
+-Create a web version using Flask or Django.
+
+---
+
+## Author
+
+** Shristi Rani **
